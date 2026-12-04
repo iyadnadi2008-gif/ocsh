@@ -1,0 +1,8 @@
+# built program and test files
+code/ocsh
+code/f.txt
+*.o
+*.pdb
+
+# editor settings
+.vscode/

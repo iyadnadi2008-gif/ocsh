@@ -1,0 +1,4 @@
+# keep Linux line endings (needed for Makefile and demo.sh on Linux)
+* text=auto eol=lf
+# the report is a binary file: never change it
+*.pdf binary
