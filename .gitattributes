@@ -2,3 +2,4 @@
 * text=auto eol=lf
 # the report is a binary file: never change it
 *.pdf binary
+*.mp4 binary
